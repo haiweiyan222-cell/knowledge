@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>知源 · 企业知识库平台（可交互原型）</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-active-page="login">
+  <div class="demo-strip">
+    <span class="demo-strip-dot"></span>
+    <span>演示原型 · 模拟数据 · 纯前端交互</span>
+    <span class="demo-strip-sep">|</span>
+    <span>左侧导航切换页面，右侧面板随页面定位自动展示对应页面文档</span>
+  </div>
+
+  <header class="topbar" id="topbar" aria-label="顶部导航"></header>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="左侧导航"></aside>
+    <main class="content" id="pageContent" aria-live="polite"></main>
+    <aside class="doc-panel" id="pageDocPanel" data-doc-for="" aria-label="页面文档"></aside>
+  </div>
+
+  <div id="toastRoot" class="toast-root" aria-live="polite"></div>
+  <div id="modalRoot"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/page-docs.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/pages-entry.js"></script>
+  <script src="js/pages-knowledge.js"></script>
+  <script src="js/pages-admin.js"></script>
+  <script src="js/pages-intel.js"></script>
+  <script src="js/pages-analytics.js"></script>
+  <script src="js/boot.js"></script>
+</body>
+</html>
